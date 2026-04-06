@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP Supergateway Playground</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>MCP Supergateway Playground</h1>
+      <div class="status-area" id="status-area">
+        <div class="status-indicator">
+          <span class="status-dot" id="status-dot-tools"></span>
+          <span class="status-label">Tools</span>
+        </div>
+        <div class="status-indicator">
+          <span class="status-dot" id="status-dot-resources"></span>
+          <span class="status-label">Resources</span>
+        </div>
+        <div class="status-indicator">
+          <span class="status-dot" id="status-dot-prompts"></span>
+          <span class="status-label">Prompts</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="tools" role="tab" aria-selected="true">
+        Tools
+      </button>
+      <button class="tab-btn" data-tab="resources" role="tab" aria-selected="false">
+        Resources
+      </button>
+      <button class="tab-btn" data-tab="prompts" role="tab" aria-selected="false">
+        Prompts
+      </button>
+    </nav>
+
+    <section class="tab-panel active" id="tab-tools">
+      <h2>Available Tools</h2>
+      <div class="item-list" id="tools-list">
+        <p class="placeholder">Loading tools…</p>
+      </div>
+      <div class="result-area" id="tools-result" hidden>
+        <h3>Result</h3>
+        <pre><code id="tools-result-code"></code></pre>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="tab-resources">
+      <h2>Available Resources</h2>
+      <div class="item-list" id="resources-list">
+        <p class="placeholder">Loading resources…</p>
+      </div>
+      <div class="result-area" id="resources-result" hidden>
+        <h3>Result</h3>
+        <pre><code id="resources-result-code"></code></pre>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="tab-prompts">
+      <h2>Available Prompts</h2>
+      <div class="item-list" id="prompts-list">
+        <p class="placeholder">Loading prompts…</p>
+      </div>
+      <div class="result-area" id="prompts-result" hidden>
+        <h3>Result</h3>
+        <pre><code id="prompts-result-code"></code></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
